@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LTWeb05_Bai01", "LTWeb05_Bai01\LTWeb05_Bai01.csproj", "{7CED2703-204C-4B12-8589-567F7418A7CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LTWeb05_Bai02", "LTWeb05_Bai02\LTWeb05_Bai02.csproj", "{C11F1298-A375-4C93-B6A8-C1316B34B92C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7CED2703-204C-4B12-8589-567F7418A7CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CED2703-204C-4B12-8589-567F7418A7CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CED2703-204C-4B12-8589-567F7418A7CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CED2703-204C-4B12-8589-567F7418A7CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C11F1298-A375-4C93-B6A8-C1316B34B92C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C11F1298-A375-4C93-B6A8-C1316B34B92C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C11F1298-A375-4C93-B6A8-C1316B34B92C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C11F1298-A375-4C93-B6A8-C1316B34B92C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {96DB21B3-3655-4ADF-AF8A-77F3B924E9E2}
+	EndGlobalSection
+EndGlobal
